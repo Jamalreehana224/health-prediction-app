@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Health Prediction App</title>
+</head>
+
+<body>
+
+<h1>Health Prediction Application</h1>
+
+<p>My first AI/ML project</p>
+
+</body>
+
+</html>

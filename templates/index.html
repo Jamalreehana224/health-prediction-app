@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Health Prediction App</title>
+
+</head>
+
+<body>
+
+<h1>Health Prediction Application</h1>
+
+<form action="/add" method="POST">
+
+<input
+type="text"
+name="name"
+placeholder="Full Name"
+required>
+
+<br><br>
+
+<input
+type="email"
+name="email"
+placeholder="Email"
+required>
+
+<br><br>
+
+<input
+type="number"
+name="glucose"
+placeholder="Glucose"
+required>
+
+<br><br>
+
+<button type="submit">
+
+Save
+
+</button>
+
+</form>
+
+<hr>
+
+<h2>Patient Records</h2>
+
+{% for p in patients %}
+
+<p>
+
+{{p.name}}
+-
+{{p.email}}
+-
+{{p.glucose}}
+
+<a href="/edit/{{p.id}}">
+
+Edit
+
+</a>
+
+<a href="/delete/{{p.id}}">
+
+Delete
+
+</a>
+
+</p>
+
+{% endfor %}
+
+</body>
+
+</html>
